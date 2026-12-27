@@ -1,0 +1,68 @@
+{
+  "name": "regexlab",
+  "displayName": "RegexLab - Regex Tester, Highlighter & Replacer",
+  "description": "Test regular expressions, highlight matches and replace text locally in VS Code. Pro unlocks replace-all and code snippet generation.",
+  "version": "1.0.0",
+  "publisher": "tabulane",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tabulane/regexlab.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tabulane/regexlab/issues"
+  },
+  "icon": "images/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other"],
+  "keywords": ["regex", "regular expression", "test", "replace", "highlight", "snippet"],
+  "activationEvents": [],
+  "main": "./dist/extension.js",
+  "galleryBanner": { "color": "#1E2433", "theme": "dark" },
+  "scripts": {
+    "vscode:prepublish": "npm run bundle",
+    "compile": "tsc -p ./",
+    "bundle": "esbuild src/extension.ts --bundle --outfile=dist/extension.js --external:vscode --format=cjs --platform=node --target=node18",
+    "watch": "esbuild src/extension.ts --bundle --outfile=dist/extension.js --external:vscode --format=cjs --platform=node --target=node18 --watch --sourcemap",
+    "test": "npm run compile && node --test out/test/*.test.js",
+    "package": "vsce package --allow-missing-repository",
+    "publish:marketplace": "vsce publish --oidc --allow-missing-repository"
+  },
+  "contributes": {
+    "commands": [
+      { "command": "regexlab.testRegex", "title": "RegexLab: Test Regex & Highlight Matches" },
+      { "command": "regexlab.clearHighlights", "title": "RegexLab: Clear Highlights" },
+      { "command": "regexlab.replaceAll", "title": "RegexLab: Replace All (Pro)" },
+      { "command": "regexlab.generateSnippet", "title": "RegexLab: Generate Code Snippet (Pro)" },
+      { "command": "regexlab.openPurchasePage", "title": "RegexLab: Buy Pro License" },
+      { "command": "regexlab.activateLicense", "title": "RegexLab: Activate License Key" },
+      { "command": "regexlab.deactivateLicense", "title": "RegexLab: Deactivate License Key" },
+      { "command": "regexlab.showLicenseStatus", "title": "RegexLab: Show License Status" }
+    ],
+    "configuration": {
+      "title": "RegexLab",
+      "properties": {
+        "regexlab.purchaseUrl": {
+          "type": "string",
+          "default": "",
+          "description": "URL of the Gumroad product page. Set this before publishing."
+        },
+        "regexlab.gumroadProductId": {
+          "type": "string",
+          "default": "",
+          "description": "Gumroad product_id from the License key block on the product Content tab."
+        }
+      }
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^4.1.0",
+    "esbuild": "^0.28.0",
+    "typescript": "^5.5.0"
+  },
+  "dependencies": {}
+}
