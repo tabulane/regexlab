@@ -2,7 +2,7 @@
   "name": "regexlab",
   "displayName": "RegexLab - Regex Tester, Highlighter & Replacer",
   "description": "Test regular expressions, highlight matches and replace text locally in VS Code. Pro unlocks replace-all and code snippet generation.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "tabulane",
   "license": "MIT",
   "repository": {
