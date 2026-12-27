@@ -2,7 +2,7 @@
   "name": "regexlab",
   "displayName": "RegexLab - Regex Tester, Highlighter & Replacer",
   "description": "Test regular expressions, highlight matches and replace text locally in VS Code. Pro unlocks replace-all and code snippet generation.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "publisher": "tabulane",
   "license": "MIT",
   "repository": {
@@ -24,7 +24,7 @@
   "scripts": {
     "vscode:prepublish": "npm run bundle",
     "compile": "tsc -p ./",
-    "bundle": "esbuild src/extension.ts --bundle --outfile=dist/extension.js --external:vscode --format=cjs --platform=node --target=node18",
+    "bundle": "esbuild src/extension.ts --bundle --outfile=dist/extension.js --external:vscode --format=cjs --platform=node --target=node18 --minify",
     "watch": "esbuild src/extension.ts --bundle --outfile=dist/extension.js --external:vscode --format=cjs --platform=node --target=node18 --watch --sourcemap",
     "test": "npm run compile && node --test out/test/*.test.js",
     "package": "vsce package --allow-missing-repository",

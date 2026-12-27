@@ -46,6 +46,12 @@ Flags supported: `d g i m s u v y`.
 - Gumroad is the merchant of record; buyers see only the store/profile name
   and a support email.
 
-## License
+## License & Terms
 
-MIT — see `LICENSE`.
+The source code in this repository is MIT licensed (see `LICENSE`).
+
+Pro features are commercial software licensed to the purchaser through Gumroad:
+one license key per purchaser (or per seat, where seat purchase is enabled),
+for use on your own machines. Redistributing the packaged extension (.vsix),
+sharing or reselling license keys, and removing copyright notices are not
+permitted. Gumroad can revoke keys for purchases that are refunded or charged back.
