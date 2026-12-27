@@ -46,12 +46,12 @@
       "properties": {
         "regexlab.purchaseUrl": {
           "type": "string",
-          "default": "",
+          "default": "https://tabulane.gumroad.com/l/regexlab-pro",
           "description": "URL of the Gumroad product page. Set this before publishing."
         },
         "regexlab.gumroadProductId": {
           "type": "string",
-          "default": "",
+          "default": "Rssk7Ap6PCHCn-EXAyLM_w==",
           "description": "Gumroad product_id from the License key block on the product Content tab."
         }
       }
