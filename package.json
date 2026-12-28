@@ -2,7 +2,7 @@
   "name": "regexlab",
   "displayName": "RegexLab - Regex Tester, Highlighter & Replacer",
   "description": "Test regular expressions, highlight matches and replace text locally in VS Code. Pro unlocks replace-all and code snippet generation.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "publisher": "tabulane",
   "license": "MIT",
   "repository": {
@@ -16,11 +16,23 @@
   "engines": {
     "vscode": "^1.85.0"
   },
-  "categories": ["Other"],
-  "keywords": ["regex", "regular expression", "test", "replace", "highlight", "snippet"],
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "regex",
+    "regular expression",
+    "test",
+    "replace",
+    "highlight",
+    "snippet"
+  ],
   "activationEvents": [],
   "main": "./dist/extension.js",
-  "galleryBanner": { "color": "#1E2433", "theme": "dark" },
+  "galleryBanner": {
+    "color": "#1E2433",
+    "theme": "dark"
+  },
   "scripts": {
     "vscode:prepublish": "npm run bundle",
     "compile": "tsc -p ./",
@@ -32,14 +44,38 @@
   },
   "contributes": {
     "commands": [
-      { "command": "regexlab.testRegex", "title": "RegexLab: Test Regex & Highlight Matches" },
-      { "command": "regexlab.clearHighlights", "title": "RegexLab: Clear Highlights" },
-      { "command": "regexlab.replaceAll", "title": "RegexLab: Replace All (Pro)" },
-      { "command": "regexlab.generateSnippet", "title": "RegexLab: Generate Code Snippet (Pro)" },
-      { "command": "regexlab.openPurchasePage", "title": "RegexLab: Buy Pro License" },
-      { "command": "regexlab.activateLicense", "title": "RegexLab: Activate License Key" },
-      { "command": "regexlab.deactivateLicense", "title": "RegexLab: Deactivate License Key" },
-      { "command": "regexlab.showLicenseStatus", "title": "RegexLab: Show License Status" }
+      {
+        "command": "regexlab.testRegex",
+        "title": "RegexLab: Test Regex & Highlight Matches"
+      },
+      {
+        "command": "regexlab.clearHighlights",
+        "title": "RegexLab: Clear Highlights"
+      },
+      {
+        "command": "regexlab.replaceAll",
+        "title": "RegexLab: Replace All (Pro)"
+      },
+      {
+        "command": "regexlab.generateSnippet",
+        "title": "RegexLab: Generate Code Snippet (Pro)"
+      },
+      {
+        "command": "regexlab.openPurchasePage",
+        "title": "RegexLab: Buy Pro License"
+      },
+      {
+        "command": "regexlab.activateLicense",
+        "title": "RegexLab: Activate License Key"
+      },
+      {
+        "command": "regexlab.deactivateLicense",
+        "title": "RegexLab: Deactivate License Key"
+      },
+      {
+        "command": "regexlab.showLicenseStatus",
+        "title": "RegexLab: Show License Status"
+      }
     ],
     "configuration": {
       "title": "RegexLab",
@@ -53,6 +89,11 @@
           "type": "string",
           "default": "Rssk7Ap6PCHCn-EXAyLM_w==",
           "description": "Gumroad product_id from the License key block on the product Content tab."
+        },
+        "regexlab.allAccessProductId": {
+          "type": "string",
+          "default": "",
+          "description": "Gumroad product_id of the Tabulane All-Access subscription product. Keys from that product also activate Pro."
         }
       }
     }
